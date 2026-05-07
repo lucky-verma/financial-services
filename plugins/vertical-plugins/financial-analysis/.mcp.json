@@ -30,7 +30,7 @@
     },
     "lseg": {
       "type": "http",
-      "url": "https://api.analytics.lseg.com/lfa/mcp"
+      "url": "https://api.analytics.lseg.com/lfa/mcp/server-cl"
     },
     "pitchbook": {
       "type": "http",
